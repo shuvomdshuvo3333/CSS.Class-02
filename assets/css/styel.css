@@ -1,0 +1,42 @@
+h1{
+    color: rgb(255, 0, 0) !important;
+    font-size: 40px;
+    text-align: center;
+    text-decoration: underline wavy;
+}
+
+ div{
+    text-align: center;
+
+ }
+
+  .blog{
+    width: calc(350px - 50px);
+    background-color: rgb(100, 150, 191);
+    padding: 25px;
+    margin: 10px;
+    display: inline-block;
+
+  }
+  button{
+    width: 150px;
+    height: 50px;
+    border: none;
+    border: 1px dashed black ;
+    background-color: rgb(212, 205, 140);
+    color: rgb(236, 4, 8);
+    border-radius: 50px;
+
+  }
+
+
+  .md{
+    background-color: blueviolet;
+  }
+
+  .shuvo{
+    background-color: coral;
+  }
+
+
+
